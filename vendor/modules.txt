@@ -9,8 +9,6 @@ github.com/beorn7/perks/quantile
 github.com/golang/protobuf/proto
 # github.com/howeyc/fsnotify v0.9.0
 github.com/howeyc/fsnotify
-# github.com/konsorten/go-windows-terminal-sequences v1.0.1
-github.com/konsorten/go-windows-terminal-sequences
 # github.com/kr/beanstalk v0.0.0-20150923205605-e99e1a384e4a
 github.com/kr/beanstalk
 # github.com/matttproud/golang_protobuf_extensions v1.0.0
@@ -21,19 +19,20 @@ github.com/prometheus/client_golang/prometheus/promhttp
 # github.com/prometheus/client_model v0.0.0-20170216185247-6f3806018612
 github.com/prometheus/client_model/go
 # github.com/prometheus/common v0.0.0-20171006141418-1bab55dd05db
-github.com/prometheus/common/log
 github.com/prometheus/common/expfmt
-github.com/prometheus/common/model
 github.com/prometheus/common/internal/bitbucket.org/ww/goautoneg
+github.com/prometheus/common/log
+github.com/prometheus/common/model
 # github.com/prometheus/procfs v0.0.0-20171017214025-a6e9df898b13
 github.com/prometheus/procfs
 github.com/prometheus/procfs/xfs
-# github.com/sirupsen/logrus v1.4.2
+# github.com/sirupsen/logrus v1.8.3
 github.com/sirupsen/logrus
-# golang.org/x/sys v0.0.0-20190523142557-0e01d883c5c5
-golang.org/x/sys/windows/svc/eventlog
+# golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8
+golang.org/x/sys/internal/unsafeheader
 golang.org/x/sys/unix
 golang.org/x/sys/windows
 golang.org/x/sys/windows/registry
+golang.org/x/sys/windows/svc/eventlog
 # gopkg.in/alecthomas/kingpin.v2 v2.2.6
 gopkg.in/alecthomas/kingpin.v2
